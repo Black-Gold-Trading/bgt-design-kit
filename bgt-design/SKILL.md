@@ -3,7 +3,7 @@ name: bgt-design
 description: "Black Gold Trading's design system for pages outside its website. Use it whenever you build or change a web page, funnel page, landing page or page section for Black Gold Trading (BGT), including anything for GHL (GoHighLevel), so it looks like blackgoldtrading.ai: its colors, fonts, components and sections, checked before you hand it over."
 ---
 
-# BGT design kit 1.0.1
+# BGT design kit 1.0.3
 
 For any page or part of a page for Black Gold Trading: GHL funnel pages, landing pages, sections to paste into GHL.
 

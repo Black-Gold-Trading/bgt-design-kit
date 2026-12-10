@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""BGT design kit 1.0.1: checks a page against the kit's rules before anyone pastes it into GHL.
+"""BGT design kit 1.0.3: checks a page against the kit's rules before anyone pastes it into GHL.
 
     python3 scripts/check_page.py page.html [another.html ...] [--kit <folder>] [--json]
 
@@ -17,7 +17,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote_plus
 
-KIT_VERSION = "1.0.1"
+KIT_VERSION = "1.0.3"
 
 STAMP = re.compile(r"/\*! BGT design kit (\d+\.\d+\.\d+)")
 COLOR = re.compile(r"#[0-9a-fA-F]{3,8}\b|\b(?:rgba?|hsla?|hwb|lab|lch|oklab|oklch|color)\(")

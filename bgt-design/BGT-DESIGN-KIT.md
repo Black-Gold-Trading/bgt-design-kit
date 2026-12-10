@@ -1,4 +1,4 @@
-# BGT design kit 1.0.1
+# BGT design kit 1.0.3
 
 Black Gold Trading's design system, for pages built outside the website: GHL funnel pages, landing pages, anything an
 AI assistant writes for BGT. Everything here comes from the same files the website is built from, so a page made with
@@ -7,8 +7,9 @@ it looks like blackgoldtrading.ai and stays that way.
 **For the person:** give your assistant this file and `bgt.css` (in Claude, the `bgt-design` skill already has them;
 for ChatGPT, Gemini and Grok, the setup steps and the newest kit are at https://github.com/Black-Gold-Trading/bgt-design-kit), then ask for the page as you
 normally would. The assistant builds it from the sections and components below, checks it,
-and hands you two things to paste into GHL: `bgt.css` and the page's HTML. Want something the kit doesn't have? See
-"Changing the design system" at the end: don't make it up on the page.
+and hands you two things to paste into GHL: `bgt.css` and the page's HTML. Everything below, as it looks:
+https://black-gold-trading.github.io/bgt-design-kit/. Want something the kit doesn't have? See "Changing the design system" at the end: don't make it up on the
+page.
 
 **For the assistant:** follow the rules exactly. They are what keeps every BGT page consistent, and they are checked.
 
@@ -723,7 +724,7 @@ the form matches the page:
 - One `<h1>`; each section has its `<h2>`; the words in `<em>` are the ones that matter.
 - Every class is in `classes.txt`; no `style` attributes; no colors or fonts typed in.
 - The footer and its disclosures are there, word for word from the website.
-- `bgt.css` is the latest: its stamp says 1.0.1.
+- `bgt.css` is the latest: its stamp says 1.0.3.
 
 ## Changing the design system
 

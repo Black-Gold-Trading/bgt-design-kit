@@ -1,4 +1,4 @@
-# BGT design kit 1.0.1
+# BGT design kit 1.0.3
 
 Black Gold Trading's design system, packaged for AI assistants. Give it to yours (Claude, ChatGPT, Gemini, Grok) and
 the pages it builds for BGT, such as GHL funnel pages, landing pages and sections, come out looking like
@@ -6,6 +6,9 @@ blackgoldtrading.ai: the same colors, fonts, buttons and sections, checked befor
 
 It's made from the same files as the website, and a new version appears here on its own whenever the design system
 changes.
+
+**See it:** [the design system's page](https://black-gold-trading.github.io/bgt-design-kit/) shows every color, font, icon, component and page section, with the
+HTML for each.
 
 **Get it:** [bgt-design.zip](https://github.com/Black-Gold-Trading/bgt-design-kit/releases/latest/download/bgt-design.zip) (the whole kit, for your assistant's Skills) · the guide on its own:
 [BGT-DESIGN-KIT.md](https://raw.githubusercontent.com/Black-Gold-Trading/bgt-design-kit/main/bgt-design/BGT-DESIGN-KIT.md) and [bgt.css](https://raw.githubusercontent.com/Black-Gold-Trading/bgt-design-kit/main/bgt-design/bgt.css)
