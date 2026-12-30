@@ -1,4 +1,4 @@
-# BGT design kit 1.0.3
+# BGT design kit 1.0.5
 
 Black Gold Trading's design system, packaged for AI assistants. Give it to yours (Claude, ChatGPT, Gemini, Grok) and
 the pages it builds for BGT, such as GHL funnel pages, landing pages and sections, come out looking like

@@ -1,4 +1,4 @@
-# BGT design kit 1.0.3
+# BGT design kit 1.0.5
 
 Black Gold Trading's design system, for pages built outside the website: GHL funnel pages, landing pages, anything an
 AI assistant writes for BGT. Everything here comes from the same files the website is built from, so a page made with
@@ -724,7 +724,7 @@ the form matches the page:
 - One `<h1>`; each section has its `<h2>`; the words in `<em>` are the ones that matter.
 - Every class is in `classes.txt`; no `style` attributes; no colors or fonts typed in.
 - The footer and its disclosures are there, word for word from the website.
-- `bgt.css` is the latest: its stamp says 1.0.3.
+- `bgt.css` is the latest: its stamp says 1.0.5.
 
 ## Changing the design system
 
@@ -737,4 +737,4 @@ at once.
 The newest kit is always at https://github.com/Black-Gold-Trading/bgt-design-kit. When its version is newer than this file's, download it and upload it in place
 of this one, in whichever assistant you use.
 
-Made from Black-Gold-Trading/bgt-web's design system at 100cc66, as the platform holds it.
+Made from Black-Gold-Trading/bgt-web's design system at 4c097b2, as the platform holds it.
